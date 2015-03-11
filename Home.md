@@ -1,7 +1,7 @@
-Welcome to the Kapitola16 wiki!
-tu su: 
-Kapitola 16:
-option a kontextove menu
-to iste generovane z xml
-Kapitola 17:
-toast, alert
+Welcome to the Kapitola16 wiki!<br>
+tu su: <br>
+Kapitola 16:<br>
+option a kontextove menu<br>
+to iste generovane z xml<br>
+Kapitola 17:<br>
+toast, alert<br>
